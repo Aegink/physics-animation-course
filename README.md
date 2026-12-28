@@ -62,3 +62,10 @@
 三重全过才进 G2。发布后若发现错：置顶更正 + 48 小时修正版 + 漏查原因补进审查表。
 7. 发布文案：每集写 meta.json（钩子/知识点/易错点/自测/答案），跑 `tools/make_publish_copy.py <episode目录>`
    生成 B站/抖音/视频号三版标题简介标签+封面文案+置顶评论，全部可直接复制；自检含此项，共 13 项。
+
+## 仓库规范化管理（GitHub 公开仓 Aegink/physics-animation-course）
+
+- 代码、脚本、核查表、发布文案进仓库 main 分支，一集一文件夹。
+- 成片视频不进 git 历史，统一发 GitHub Releases 附件（文件名 集号-英文slug.mp4（GitHub附件会去掉中文名）），避免仓库膨胀；
+  193 集视频总量预计约 700MB，Releases 单文件上限 2GB，足够长期用。
+- 许可：代码 MIT，课程内容 CC BY-NC-SA 4.0（见 LICENSE.md）；纠错走 Issue（见 CONTRIBUTING.md）。
