@@ -1,0 +1,13 @@
+[
+{"id":1,"segments":[2],"claim":"长度国际单位是米，常用单位千米分米厘米毫米微米纳米","condition":"国际单位制","source":"人教版八年级上册1.1","verify":"教材对照","counterexample":"无"},
+{"id":2,"segments":[2],"claim":"1km=1000m，1m=100cm=1000mm","condition":"单位换算定义","source":"十进制词头定义","verify":"check.py断言","counterexample":"无","numbers":["一千","一百"]},
+{"id":3,"segments":[3],"claim":"分度值是相邻刻度线间长度，决定精确程度","condition":"刻度尺","source":"人教版八年级上册1.1","verify":"教材对照","counterexample":"无"},
+{"id":4,"segments":[4],"claim":"零刻线对准一端、刻度线紧贴、平行；视线与尺面垂直","condition":"刻度尺正确使用","source":"人教版教师之家1.1","verify":"教材对照","counterexample":"零刻线磨损时改选其他刻线为起点——画面标注"},
+{"id":5,"segments":[5],"claim":"读数估读到分度值下一位；例2.77cm=准确2.7+估读0.07","condition":"分度值1mm","source":"人教版1.1读数规则","verify":"check.py断言2.7+0.07=2.77","counterexample":"分度值不同估读位不同——条件已登记","numbers":["二点七七","二点七","零点零七"]},
+{"id":6,"segments":[5],"claim":"记录必须带单位","condition":"测量记录","source":"人教版1.1","verify":"教材对照","counterexample":"无"},
+{"id":7,"segments":[6],"claim":"时间国际单位秒；1min=60s，1h=3600s；停表先读小盘分钟再读大盘秒","condition":"常用停表","source":"人教版1.1","verify":"check.py断言60*60=3600","counterexample":"电子停表读法不同——限定机械停表","numbers":["六十","三千六百"]},
+{"id":8,"segments":[7],"claim":"误差是测量值与真实值差别，不可避免，可减小","condition":"任何测量","source":"人教版1.1误差","verify":"教材对照","counterexample":"无"},
+{"id":9,"segments":[7,8],"claim":"减小误差：多次测量求平均、精密工具、改进方法；错误可避免","condition":"平均前剔除错误数据","source":"人教版1.1","verify":"教材对照","counterexample":"含错误数据求平均反而更差——画面标注先剔除"},
+{"id":10,"segments":[8],"claim":"估读的零不能省，如3.50cm末尾零表示估读到百分位","condition":"分度值1mm","source":"人教版1.1易错警示","verify":"位数分析","counterexample":"无","numbers":["三点五零"]},
+{"id":11,"segments":[9],"claim":"自测：分度值1mm估读到0.1mm位（厘米的百分位）","condition":"估读下一位规则","source":"结论5推导","verify":"推导","counterexample":"无"}
+]

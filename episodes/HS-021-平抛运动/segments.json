@@ -1,0 +1,72 @@
+[
+  {
+    "id": 0,
+    "title": "导入",
+    "text": "欢迎来到《物理全程动画课》。这一集，我们来搞懂平抛运动：小球为什么走抛物线？落地时间，又由谁决定？",
+    "file": "/home/hatch/workspace/physics-video-pilot/audio/seg00.mp3",
+    "duration": 11.207375
+  },
+  {
+    "id": 1,
+    "text": "把小球从桌面水平抛出，它会怎样落下？先别急着套公式，我们把运动拆开看。",
+    "title": "钩子",
+    "file": "/home/hatch/workspace/physics-video-pilot/audio/seg01.mp3",
+    "duration": 8.572083
+  },
+  {
+    "id": 2,
+    "text": "平抛运动，就是初速度水平、只受重力作用的运动。忽略空气阻力时，加速度始终竖直向下，大小是 g。",
+    "title": "定义",
+    "file": "/home/hatch/workspace/physics-video-pilot/audio/seg02.mp3",
+    "duration": 10.783833
+  },
+  {
+    "id": 3,
+    "text": "关键一步，是把运动分解。水平方向不受力，所以做匀速直线运动；竖直方向初速度为零，做自由落体运动。",
+    "title": "分解",
+    "file": "/home/hatch/workspace/physics-video-pilot/audio/seg03.mp3",
+    "duration": 11.254417
+  },
+  {
+    "id": 4,
+    "text": "于是，水平位移 x 等于 v 零 t；竖直位移 y 等于二分之一 g t 的平方。两个方向，共用同一个时间 t。",
+    "title": "位移公式",
+    "file": "/home/hatch/workspace/physics-video-pilot/audio/seg04.mp3",
+    "duration": 12.007375
+  },
+  {
+    "id": 5,
+    "text": "取抛出点为原点，y 向下为正。消去 t，就得到 y 等于 g 除以二倍 v 零平方，再乘 x 平方。这是一条抛物线。",
+    "title": "轨迹",
+    "file": "/home/hatch/workspace/physics-video-pilot/audio/seg05.mp3",
+    "duration": 12.007375
+  },
+  {
+    "id": 6,
+    "text": "速度也要分解。水平分速度始终是 v 零；竖直分速度 v y 等于 g t，越来越大，所以合速度的方向不断向下偏。",
+    "title": "速度分解",
+    "file": "/home/hatch/workspace/physics-video-pilot/audio/seg06.mp3",
+    "duration": 10.972083
+  },
+  {
+    "id": 7,
+    "text": "看一个例子。高度二十米，初速度十米每秒，g 取十。由 y 等于二分之一 g t 平方，得 t 等于二秒；水平距离 x 等于 v 零 t，等于二十米。落地时竖直分速度是二十米每秒，合速度大小约二十二点四米每秒。",
+    "title": "例题",
+    "file": "/home/hatch/workspace/physics-video-pilot/audio/seg07.mp3",
+    "duration": 21.983833
+  },
+  {
+    "id": 8,
+    "text": "最容易错的是：同一高度、忽略空气阻力时，平抛的时间只由高度决定，与初速度无关。初速度越大，只是飞得越远，不会落得越晚。",
+    "title": "易错点",
+    "file": "/home/hatch/workspace/physics-video-pilot/audio/seg08.mp3",
+    "duration": 12.666167
+  },
+  {
+    "id": 9,
+    "text": "记住一句话：水平匀速，竖直自由落体，时间是桥梁。最后想一想：高度不变、初速度加倍，落地时间与水平距离，分别怎样变化？",
+    "title": "总结自测",
+    "file": "/home/hatch/workspace/physics-video-pilot/audio/seg09.mp3",
+    "duration": 13.089708
+  }
+]

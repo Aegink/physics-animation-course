@@ -1,0 +1,13 @@
+[
+{"id":1,"segments":[2],"claim":"平抛：初速度水平、只受重力","condition":"抛出后、忽略空气阻力","source":"人教版必修第二册第五章抛体运动","verify":"定义对照教材","counterexample":"有空气阻力时不成立——旁白已声明忽略空气阻力"},
+{"id":2,"segments":[2],"claim":"加速度 a=g 竖直向下","condition":"忽略空气阻力、高度变化不大 g 近似恒定","source":"牛顿第二定律 mg=ma","verify":"推导","counterexample":"高空 g 变小——中学范围高度内近似成立，条件已登记"},
+{"id":3,"segments":[3],"claim":"水平方向不受力→匀速直线运动","condition":"重力无水平分量、忽略空气阻力","source":"教材分解方法","verify":"受力分析","counterexample":"有风/阻力时水平减速——已声明忽略"},
+{"id":4,"segments":[3],"claim":"竖直方向初速为零→自由落体","condition":"初速度水平","source":"分速度初值 vy0=0","verify":"分解","counterexample":"斜抛不成立——本集限定平抛"},
+{"id":5,"segments":[4],"claim":"x=v0·t","condition":"水平匀速","source":"匀速直线运动公式","verify":"量纲 (m/s)·s=m，check.py断言","counterexample":"无"},
+{"id":6,"segments":[4],"claim":"y=½·g·t²","condition":"y向下为正、原点在抛出点","source":"自由落体公式","verify":"量纲 (m/s²)·s²=m","counterexample":"y向上为正则带负号——约定已写进旁白和画面"},
+{"id":7,"segments":[5],"claim":"轨迹 y=[g/(2v0²)]x² 抛物线","condition":"由x、y消t，理想模型","source":"代数消元","verify":"系数量纲1/m×m²=m","counterexample":"有阻力时轨迹非抛物线——理想模型已声明"},
+{"id":8,"segments":[6],"claim":"vx=v0不变，vy=g·t变大，合速度方向下偏","condition":"同上","source":"速度分解","verify":"量纲+单调性","counterexample":"无"},
+{"id":9,"segments":[7],"claim":"例题 h=20m v0=10m/s g=10 → t=2s x=20m vy=20m/s v≈22.4m/s","condition":"g取10已声明（近似值）","source":"公式代入","verify":"check.py数值断言 hypot(10,20)=22.36","counterexample":"g=9.8时数值略变——旁白明说g取十","numbers":["二十","二十二点四","二秒"]},
+{"id":10,"segments":[8],"claim":"落地时间只由高度决定，与v0无关","condition":"同一高度、忽略空气阻力、同一地点g相同","source":"t=√(2h/g)不含v0","verify":"公式+极限h×4→t×2断言","counterexample":"不同高度/有阻力时不成立——条件已进旁白"},
+{"id":11,"segments":[9],"claim":"自测：h不变v0加倍→t不变x加倍","condition":"同结论10","source":"x=v0·t","verify":"比例推导","counterexample":"无"}
+]
